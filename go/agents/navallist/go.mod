@@ -1,12 +1,12 @@
 module navallist
 
-go 1.24.4
+go 1.25.0
 
 require (
 	github.com/centrifugal/centrifuge v0.38.0
 	github.com/charmbracelet/log v0.4.2
 	github.com/felixge/httpsnoop v1.0.4
-	github.com/jackc/pgx/v5 v5.8.0
+	github.com/jackc/pgx/v5 v5.9.0
 	github.com/jmoiron/sqlx v1.4.0
 	google.golang.org/adk v0.4.0
 	google.golang.org/genai v1.44.0
