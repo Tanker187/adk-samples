@@ -106,7 +106,7 @@ pluggy==1.6.0
 propcache==0.3.2
 proto-plus==1.26.1
 protobuf==6.32.0
-pyarrow==21.0.0
+pyarrow==23.0.1
 pyasn1==0.6.1
 pyasn1_modules==0.4.2
 pycparser==2.22
